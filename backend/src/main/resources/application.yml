@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: advertisement-service
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:local}  # 기본값: local
+  
+  # 공통 설정은 각 프로파일별 설정 파일에서 상속됩니다.
